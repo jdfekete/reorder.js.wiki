@@ -8,4 +8,19 @@ See one of:
 * [Core](#reorder-core) - Matrix, Graphs, Permutations
 * [Conversion](#reorder-conversions) - Converting Matrix into Graphs and vice versa
 * [Reordering](#reorder-reorder) - Finding a good order
+* [Visualization](#reorder-visualization) - Visualizing the results
+
+## [Reorder.js (core)](Core)
+
+### [Matrix](Matrix)
+
+### [Graph](Graph)
+
+### [Permutation](Permutation)
+
+## [Conversion](Conversion)
+
+## [Reordering](Reordering)
+
+## [Visualizing](Visualizing)
 
