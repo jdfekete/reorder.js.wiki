@@ -2,7 +2,7 @@
 
 ## Resources
 
-* [Introduction]
+* [Introduction](/jdfekete/reorder.js/wiki/Introduction)
 * [API Reference](/jdfekete/reorder.js/wiki/API-Reference)
 
 ## Browser / Platform Support
