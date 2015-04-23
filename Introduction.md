@@ -12,7 +12,9 @@ Ordering is also useful for other purposes. For example, if you want to visualiz
 
 For the purpose of the **Reorder.js** library, reordering a matrix or a graph consists in computing a *permutation* of its elements. Mathematically, a permutation is a bijection of a set into itself. In the context of this library, a permutation is just an order so, if your matrix has n rows, numbered from 0 to n-1, a permutation is a table that will map every row to a position between [0,n-1]. We represent a permutation by a list of numbers.
 
-Visualizing a graph as an adjacency matrix consists in transforming it into a matrix where every row and every column is a node, and when two nodes are connected by a link, then the cell at the intersection of the row and column contain the link as the value '1' (for non-valued links). Cells that do not correspond to actual links contain the value 0. It is also a matrix, although for undirected graphs, the matrix is symmetrical. 
+Visualizing a graph as an adjacency matrix consists in transforming it into a matrix where every row and every column is a node, and when two nodes are connected by a link, then the cell at the intersection of the row and column contain the link as the value '1' (for non-valued links). Cells that do not correspond to actual links contain the value 0. It is also a matrix, although for undirected graphs, the matrix is symmetrical. The adjacency matrix of *directed graphs* is usually not symmetrical and produces a general matrix of *n* rows by *m* columns where *n* is the number of nodes with outgoing edges, and *m* is the number of nodes with incoming edges.
 
 So, reordering a matrix consists in computing a permutation of its rows and/or columns. Reordering a graph consists in computing a permutation of its nodes.
+
+A graph can be transformed into a matrix, and conversely a matrix can be also transformed into a graph. These dual representations are useful because there are multiple methods to compute orders for numerical matrices, and multiple different methods to compute orders for graphs. With **Reorder.js** we can use both methods for either.
 
