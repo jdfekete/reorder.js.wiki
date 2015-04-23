@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **API Reference**
+> [Wiki](Home) ▸ **Introduction**
 
 **Reorder.js** is a JavaScript library for reordering numerical tables and graph/networks.
 
