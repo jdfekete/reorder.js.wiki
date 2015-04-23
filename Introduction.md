@@ -10,3 +10,9 @@ Ordering is also useful for other purposes. For example, if you want to visualiz
 
 **Reorder.js** is based on two concepts: *matrix* and *graph*. A *matrix* is simply a table of *n* rows and *m* columns containing numerical values. A *graph* is a mathematical object made of a list of *vertices* or *nodes*, and *edges* or *links* connecting them. There is an equivalence between matrices and graphs.
 
+For the purpose of the **Reorder.js** library, reordering a matrix or a graph consists in computing a *permutation* of its elements. Mathematically, a permutation is a bijection of a set into itself. In the context of this library, a permutation is just an order so, if your matrix has n rows, numbered from 0 to n-1, a permutation is a table that will map every row to a position between [0,n-1]. We represent a permutation by a list of numbers.
+
+Visualizing a graph as an adjacency matrix consists in transforming it into a matrix where every row and every column is a node, and when two nodes are connected by a link, then the cell at the intersection of the row and column contain the link as the value '1' (for non-valued links). Cells that do not correspond to actual links contain the value 0. It is also a matrix, although for undirected graphs, the matrix is symmetrical. 
+
+So, reordering a matrix consists in computing a permutation of its rows and/or columns. Reordering a graph consists in computing a permutation of its nodes.
+
