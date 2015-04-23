@@ -22,5 +22,5 @@ See one of:
 
 ## [Reordering](Reordering)
 
-## [Visualizing](Visualizing)
+## [Visualization](Visualization)
 
