@@ -88,3 +88,40 @@ Allowing users to select the right algorithm interactively is done with the foll
       <option value="jaccard">Jaccard</option>
       <option value="braycurtis">Braycurtis</option>
     </select>
+
+The visualization is created with this code:
+<script>
+var margin = {top: 80, right: 0, bottom: 10, left: 80},
+    width = 720,
+    height = 720;
+
+var x = d3.scale.ordinal().rangeBands([0, width]),
+    z = d3.scale.linear().domain([0, 4]).clamp(true),
+    c = d3.scale.category10().domain(d3.range(10));
+
+var svg = d3.select("body").append("svg")
+    .attr("width", width + margin.left + margin.right)
+    .attr("height", height + margin.top + margin.bottom)
+    .style("margin-left", -margin.left + "px")
+  .append("g")
+    .attr("transform", "translate(" + margin.left + "," + margin.top + ")");
+
+    d3.json("miserables.json", function(json) {
+	var mat = matrix(json);
+	// mat.timeout = setTimeout(function() {
+	//     mat.order("group");
+	//     d3.select("#order").property("selectedIndex", 2).node().focus();
+	// }, 5000);
+	
+	d3.select("#order").on("change", function() {
+	    clearTimeout(mat.timeout);
+	    mat.order(this.value);
+	});
+	
+	d3.select("#distance").on("change", function() {
+	    clearTimeout(mat.timeout);
+	    mat.distance(this.value);
+	});
+    });
+
+</script>
