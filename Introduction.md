@@ -55,3 +55,37 @@ The **Reorder.js** library provides several reordering algorithms, applicable to
 For large sparse graphs, the *Barycenter* heuristic is much faster, about O(E+V) with E being the number of edges and V the number of nodes. Others are faster and may provide a reasonable order in short time so it is better than no reordering at all.
 
 Finally, the library offers mechanisms for tweaking the reordering algorithms to get more interactive control. The **Bertifier** system uses these mechanisms that play with the distance matrix behind the *Optimal Leaf Ordering* algorithm. Adding more user control is important and the **Reorder.js** library is designed to allow this human steering of algorithms.
+
+## Using **Reorder.js** in a browser
+
+Take a look at the examples under the directory `examples`. For example, the HTML file for the visualization of 'Les Misérables' includes the following files in `index.html`:
+
+    <script src="../../lib/d3.v3.js"></script>
+    <script src="../../lib/science.v1.js"></script>
+    <script src="../../lib/tiny-queue.js"></script>
+    <script src="../../reorder.v1.js"></script>
+    <script src="../matrix.js"></script>
+
+It loads [d3.js](http://d3js.org), then the `science.v1.js` module that contains several functions used by **Reorder.js**. It also loads the `tiny-queue.js` module used by the library `reorder.v1.js`. The last file contains some boilerplate code to create a matrix visualization for d3.
+
+Allowing users to select the right algorithm interactively is done with the following HTML code:
+    ```
+<p>Order: <select id="order">
+  <option value="name">by Name</option>
+  <option value="count">by Frequency</option>
+  <option value="group">by Cluster</option>
+  <option value="leafOrder">by Leaf Order</option>
+  <option value="leafOrderDist">by Leaf Order over Distance Matrix</option>
+  <option value="barycenter">by Crossing Reduction</option>
+  <option value="rcm">by Bandwidth Reduction (RCM)</option>
+</select>
+
+<p>Distance: <select id="distance">
+  <option value="manhattan" selected="true">Manhattan</option>
+  <option value="euclidean">Euclidean</option>
+  <option value="chebyshev">Chebyshev</option>
+  <option value="hamming">Hamming</option>
+  <option value="jaccard">Jaccard</option>
+  <option value="braycurtis">Braycurtis</option>
+</select>
+   ```
