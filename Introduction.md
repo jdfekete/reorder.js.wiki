@@ -41,3 +41,12 @@ Assuming a matrix is defined as a 2-dimensional array, reordering it consists in
     var perm = reorder.leafOrder().(mat);
     var permuted_mat = reorder.stablepermute(mat, perm);
 
+The `leafOrder` algorithm is directly applicable to an 2-D array. Other algorithms are only applicable to a graph. If you have a graph, that's perfect. Otherwise, a matrix can be transformed into a graph:
+
+    var graph = reorder.mat2graph(mat, true);
+    var perms = reorder.barycenter(graph);
+
+The `barycenter` algorithm is applicable to a graph. The matrix specified in the previous example can be turned into a directed graph using the `mat2graph` function. Note that the `barycenter` function returns a list of permutations, one per connected component. Each of them will reorder its associated connected component that can be obtained from the graph with:
+
+    var components = graph.get_components()
+
