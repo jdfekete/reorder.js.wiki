@@ -27,3 +27,17 @@ A graph can be transformed into a matrix, and conversely a matrix can be also tr
 The image below shows the co-occurence matrix diagram that visualizes character co-occurrences in Victor Hugo’s Les Misérables, reordered using **Reorder.js**. It is included as an example in the distribution of **Reorder.js**.
 
 [[images/les-miserables.png]]
+
+# Examples
+
+Assuming a matrix is defined as a 2-dimensional array, reordering it consists in computing permutations for the rows and for the columns. The code below computes it for the rows and applies the permutation to get a new matrix.
+
+    var mat = [
+	[0, 1, 0, 1, 0],
+	[1, 0, 1, 0, 1],
+	[0, 1, 0, 1, 1],
+	[1, 1, 1, 0, 0]
+    ];
+    var perm = reorder.leafOrder().(mat);
+    var permuted_mat = reorder.stablepermute(mat, perm);
+
