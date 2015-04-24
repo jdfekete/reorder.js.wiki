@@ -70,22 +70,22 @@ It loads [d3.js](http://d3js.org), then the `science.v1.js` module that contains
 
 Allowing users to select the right algorithm interactively is done with the following HTML code:
     ```
-<p>Order: <select id="order">
-  <option value="name">by Name</option>
-  <option value="count">by Frequency</option>
-  <option value="group">by Cluster</option>
-  <option value="leafOrder">by Leaf Order</option>
-  <option value="leafOrderDist">by Leaf Order over Distance Matrix</option>
-  <option value="barycenter">by Crossing Reduction</option>
-  <option value="rcm">by Bandwidth Reduction (RCM)</option>
-</select>
-
-<p>Distance: <select id="distance">
-  <option value="manhattan" selected="true">Manhattan</option>
-  <option value="euclidean">Euclidean</option>
-  <option value="chebyshev">Chebyshev</option>
-  <option value="hamming">Hamming</option>
-  <option value="jaccard">Jaccard</option>
-  <option value="braycurtis">Braycurtis</option>
-</select>
+    <p>Order: <select id="order">
+      <option value="name">by Name</option>
+      <option value="count">by Frequency</option>
+      <option value="group">by Cluster</option>
+      <option value="leafOrder">by Leaf Order</option>
+      <option value="leafOrderDist">by Leaf Order over Distance Matrix</option>
+      <option value="barycenter">by Crossing Reduction</option>
+      <option value="rcm">by Bandwidth Reduction (RCM)</option>
+    </select>
+    
+    <p>Distance: <select id="distance">
+      <option value="manhattan" selected="true">Manhattan</option>
+      <option value="euclidean">Euclidean</option>
+      <option value="chebyshev">Chebyshev</option>
+      <option value="hamming">Hamming</option>
+      <option value="jaccard">Jaccard</option>
+      <option value="braycurtis">Braycurtis</option>
+    </select>
    ```
