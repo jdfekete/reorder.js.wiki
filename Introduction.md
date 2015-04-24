@@ -69,7 +69,7 @@ Take a look at the examples under the directory `examples`. For example, the HTM
 It loads [d3.js](http://d3js.org), then the `science.v1.js` module that contains several functions used by **Reorder.js**. It also loads the `tiny-queue.js` module used by the library `reorder.v1.js`. The last file contains some boilerplate code to create a matrix visualization for d3.
 
 Allowing users to select the right algorithm interactively is done with the following HTML code:
-    ```
+
     <p>Order: <select id="order">
       <option value="name">by Name</option>
       <option value="count">by Frequency</option>
@@ -88,4 +88,3 @@ Allowing users to select the right algorithm interactively is done with the foll
       <option value="jaccard">Jaccard</option>
       <option value="braycurtis">Braycurtis</option>
     </select>
-   ```
