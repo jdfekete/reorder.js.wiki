@@ -46,7 +46,12 @@ The `leafOrder` algorithm is directly applicable to an 2-D array. Other algorith
     var graph = reorder.mat2graph(mat, true);
     var perms = reorder.barycenter(graph);
 
-The `barycenter` algorithm is applicable to a graph. The matrix specified in the previous example can be turned into a directed graph using the `mat2graph` function. Note that the `barycenter` function returns a list of permutations, one per connected component. Each of them will reorder its associated connected component that can be obtained from the graph with:
+The `barycenter` algorithm is applicable to a graph. The matrix specified in the previous example can be turned into a directed graph using the `mat2graph` function. Note that to avoid manipulating large empty matrices when possible, the `barycenter` function returns a list of permutations, one per connected component. Each of them will reorder its associated connected component that can be obtained from the graph with:
 
     var components = graph.get_components()
 
+The **Reorder.js** library provides several reordering algorithms, applicable to matrices or graphs, offering various tradeoffs between quality and speed. For example, the *Optimal Leaf Ordering* algorithm is probably the most reliable algorithm, always providing a very good reordering, but its complexity is O(n^3) (cubic with the number of rows and columns) so it can only be used for relatively small matrices (n < 1000).
+
+For large sparse graphs, the *Barycenter* heuristic is much faster, about O(E+V) with E being the number of edges and V the number of nodes. Others are faster and may provide a reasonable order in short time so it is better than no reordering at all.
+
+Finally, the library offers mechanisms for tweaking the reordering algorithms to get more interactive control. The **Bertifier** system uses these mechanisms that play with the distance matrix behind the *Optimal Leaf Ordering* algorithm. Adding more user control is important and the **Reorder.js** library is designed to allow this human steering of algorithms.
