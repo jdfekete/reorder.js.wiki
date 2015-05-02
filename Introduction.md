@@ -38,7 +38,7 @@ Assuming a matrix is defined as a 2-dimensional array, reordering it consists in
 	[0, 1, 0, 1, 1],
 	[1, 1, 1, 0, 0]
     ];
-    var perm = reorder.leafOrder().(mat);
+    var perm = reorder.leafOrder()(mat);
     var permuted_mat = reorder.stablepermute(mat, perm);
 
 The `leafOrder` algorithm is directly applicable to an 2-D array. Other algorithms are only applicable to a graph. If you have a graph, that's perfect. Otherwise, a matrix can be transformed into a graph:
