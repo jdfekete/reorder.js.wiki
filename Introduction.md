@@ -22,7 +22,7 @@ Visualizing a graph as an adjacency matrix consists in transforming it into a ma
 
 So, reordering a matrix consists in computing a permutation of its rows and/or columns. Reordering a graph consists in computing a permutation of its nodes.
 
-A graph can be transformed into a matrix, and conversely a matrix can be also transformed into a graph. These dual representations are useful because there are multiple methods to compute orders for numerical matrices, and multiple different methods to compute orders for graphs. With **Reorder.js** we can use both methods for either. 
+A graph can be transformed into a matrix, and conversely a matrix can be also transformed into a graph. These dual representations are useful because there are multiple methods to compute orders for numerical matrices, and multiple methods to compute orders for graphs. With **Reorder.js** we can use both methods for either. 
 
 The image below shows the co-occurence matrix diagram that visualizes character co-occurrences in Victor Hugo’s Les Misérables, reordered using **Reorder.js**. It is included as an example in the distribution of **Reorder.js**.
 
