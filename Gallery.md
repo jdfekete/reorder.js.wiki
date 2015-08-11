@@ -4,3 +4,8 @@ Welcome to the **Reorder.js gallery**!
 
 ## Visual Index
 
+<table>
+    <tr valign="top">
+        <td width="25%">Parallel Coordinates<br><a href="http://bl.ocks.org/jdfekete/4a0b5d8461060a3e7fe6"><img width="133" src="http://jdfekete.github.io/reorder.js/ex/pcp.png"></a></td>
+    </tr>
+</table>
