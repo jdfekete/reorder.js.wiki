@@ -73,6 +73,14 @@ See one of:
 * [optimal_leaf_order.distance](Reordering#distance) - get or set the distance function for the optimal leaf ordering algorithm.
 * [optimal_leaf_order.linkage](Reordering.linkage) - get or set the linkage for the hierarchical clustering used by the optimal leaf ordering algorithm.
 * [optimal_leaf_order.distance_matrix](Reordering#distance_matrix) - get of set the distance matrix used for computing the optimal leaf order.
+* [reorder.order](Reordering#order) - Manipulation and control of optimal leaf ordering parameters to interact with the matrix.
+* [order.distance](Reordering#order_distance) - get or set the distance function for the optimal leaf ordering.
+* [order.linkage](Reordering#order_linkage) - get or set the linkage for the hierarchical clustering used by the optimal leaf ordering algorithm.
+* [order.limits](Reordering#order_limits) - get or set the min/max indices of the matrix manipulated.
+* [order.except](Reordering#order_except) - get or set ranges of indices the ordering algorithm should not change.
+* [reorder.pca_order](Reordering#pca_order) - reorder a matrix using PCA.
+* [reorder.sort_order](Reordering#sort_order) - reorder a matrix according to a sort function.
+* [reorder.spectral_order](Reordering#spectral_order) - reorder a graph according to its Fiedler vector.
 
 
 ## [Measure](Measure)
@@ -82,8 +90,6 @@ See one of:
 * [reorder.count_crossings](Measure#count_crossings) - compute the number of crossing of a 2-layer graph.
 
 ## [Visualization](Visualization)
-
-## [Tweaking](Tweaking)
 
 ## [Statistics/Linear Algebra](LinearAlgebra)
 
