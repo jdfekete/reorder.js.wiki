@@ -49,6 +49,9 @@ See one of:
 * [reorder.graph_complete](Graph#graph_complete) - return a complete graph with a specified size.
 * [reorder.graph_connect](Graph#graph_connect) - connect all the components of a specified graph.
 * [reorder.all_pairs_distance](Graph#all_pairs_distance) - return the distance matrix of the weighted graph.
+* [reorder.bfs](Graph#bfs) - apply a function over the nodes of a graph in Breadth-First order.
+* [reorder.bfs_distances](Graph#bfs_distances) - compute the Breadth-First distances from a node of a graph.
+* [reorder.all_pairs_distance_bfs](Graph#all_pairs_distance_bfs) - compute the distance between all nodes of a graph using the Breadth-First-Search algorithm.
 
 ### [Permutation](Permutation)
 
@@ -61,6 +64,16 @@ See one of:
 ## [Reordering](Reordering)
 
 * [reorder.valuemats_reorder](Reordering#valuemats_reorder) - reorder an undirected graph using its value matrix and a matrix ordering algorithm.
+* [reorder.barycenter_order](Reordering#barycenter_order) - reorder a graph using the barycenter heuristic.
+* [reorder.adjacent_exchanges](Reordering#adjacent_exchanges) - improves a barycenter_order by swapping adjacent vertices when that decreases the number of crossings.
+* [reorder.bfs_order](Reordering#bfs_order) - reorder an undirected graph using a Breadth-First order.
+* [reorder.cuthill_mckee_order](Reordering#cuthill_mckee) - reorder an undirected graph using the Cuthill-McKee bandwith reduction algorithm (bad).
+* [reorder.reverse_cuthill_mckee](Reordering#reverse_cuthill_mckee) - reorder an undirected graph using the Reverse Cuthill-McKee bandwith reduction algorithm (bad).
+* [reorder.optimal_leaf_order](Reordering#optimal_leaf_order) - reorder a table using the Optimal Leaf Ordering algorithm.
+* [optimal_leaf_order.distance](Reordering#distance) - get or set the distance function for the optimal leaf ordering algorithm.
+* [optimal_leaf_order.linkage](Reordering.linkage) - get or set the linkage for the hierarchical clustering used by the optimal leaf ordering algorithm.
+* [optimal_leaf_order.distance_matrix](Reordering#distance_matrix) - get of set the distance matrix used for computing the optimal leaf order.
+
 
 ## [Measure](Measure)
 
@@ -101,4 +114,5 @@ See one of:
 * [reorder.poweriteration](LinearAlgebra#poweriteration) - compute the eigenvector with the largest eigenvalue from a symmetric definite positive matrix using a power iteration.
 * [reorder.poweriteration_n](LinearAlgebra#poweriteration_n] - compute the n eigenvectors with the largest eivenvalues from a symmetric definite positive matrix using a power iteration.
 * [reorder.fix_distance_matrix](LinearAlgebra#fix_distance_matrix) - fix numerical precision issues with a computed distance matrix.
-* [reorder.check_distance_matrix](LinearAlgebra#check_distance_matrix) - test if a matrix is symmatrix definite positive.
+* [reorder.check_distance_matrix](LinearAlgebra#check_distance_matrix) - test if a matrix is symmetric definite positive.
+* [reorder.ca](LinearAlgebra#ca) - compute the Correspondence Analysis (or decomposition) of a positive matrix.
