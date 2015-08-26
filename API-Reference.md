@@ -8,6 +8,7 @@ See one of:
 * [Core](#reorder-core) - Matrix, Graphs, Permutations
 * [Conversion](#reorder-conversions) - Converting Matrix into Graphs and vice versa
 * [Reordering](#reorder-reorder) - Finding a good order
+* [Measures](#reorder-measures) - Quality measures
 * [Visualization](#reorder-visualization) - Visualizing the results
 
 ## [Reorder.js (core)](Core)
@@ -15,7 +16,6 @@ See one of:
 ### [Matrix](Matrix)
 
 * [reorder.condition](Matrix#condition) - scale the rows of a matrix to be in [0,1].
-* [reorder.mat2graph](Matrix#mat2graph) - transform a matrix into a graph.
 * [reorder.random_matrix](Matrix#random_matrix) - generate a random matrix of size (n,m).
 * [reorder.transpose](Matrix#transpose) - transpose a matrix (swap rows/columns).
 
@@ -53,12 +53,22 @@ See one of:
 
 ## [Conversion](Conversion)
 
+* [reorder.mat2graph](Matrix#mat2graph) - transform a matrix into a graph.
 * [reorder.graph2mat](Conversion#graph2mat) - return a matrix from a graph.
 * [reorder.graph2valuemats](Conversion#graph2valuemats) - return a valued matrix from a weighted graph.
 
 ## [Reordering](Reordering)
 
 * [reorder.valuemats_reorder](Reordering#valuemats_reorder) - reorder an undirected graph using its value matrix and a matrix ordering algorithm.
+
+## [Measure](Measure)
+
+* [reorder.bandwidth](Measure#bandwidth) - compute the bandwidth of an ordered graph.
+* [reorder.edgesum](Measure#edgesum) - compute the edge sum measure of an ordered graph.
+* [reorder.count_crossings](Measure#count_crossings) - compute the number of crossing of a 2-layer graph.
+
 ## [Visualization](Visualization)
 
 ## [Tweaking](Tweaking)
+
+## [Linear Algebra](LinearAlgebra)
