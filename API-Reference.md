@@ -10,6 +10,7 @@ See one of:
 * [Reordering](#reorder-reorder) - Finding a good order
 * [Measures](#reorder-measures) - Quality measures
 * [Visualization](#reorder-visualization) - Visualizing the results
+* [Linear Algrebra](#reorder-linearalgrebra) - Linear Algebra
 
 ## [Reorder.js (core)](Core)
 
@@ -72,3 +73,16 @@ See one of:
 ## [Tweaking](Tweaking)
 
 ## [Linear Algebra](LinearAlgebra)
+
+* [reorder.fiedler_vector](LinearAlgrebra#fiedler_vector) - compute the Fiedler vector of a graph: the eigenvector with the smallest non-null eigenvalue of the Laplacian of the graph.
+* [reorder.correlation](LinearAlgrebra#correlation) - compute the Pearson correlation of two rows.
+* [reorder.covariance](LinearAlgebra#covariance) - compute the covariance of two rows.
+* [reorder.covariancetranspose](LinearAlgebra#covariancetranspose) - compute the covariance of two columns.
+* [reorder.distance](LinearAlgebra#distance) - provide several distance functions.
+* [distance.euclidean](LinearAlgebra#euclidean) - Euclidean (L2) distance.
+* [distance.manhattan](LinearAlgebra#manhattan) - Manhattan (L1) distance.
+* [distance.minkowski](LinearAlgebra#minkowski) - Minkowski distance.
+* [distance.chebyshev](LinearAlgebra#chebyshev) - Chebyshev distance.
+* [distance.hamming](LinearAlgebra#hamming) - Hamming distance.
+* [distance.jaccard](LinearAlgebra#jaccard) - Jaccard distance.
+* [distance.braycurtis](LinearAlgebra#braycurtis) - Braycurtis distance.
