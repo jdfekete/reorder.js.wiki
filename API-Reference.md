@@ -10,7 +10,7 @@ See one of:
 * [Reordering](#reordering) - Finding a good order
 * [Measure](#measure) - Quality measures
 * [Visualization](#visualization) - Visualizing the results
-* [Linear Algrebra](#linearalgebra) - Linear Algebra
+* [Statistics/Linear Algrebra](#statisticslinear-algebra) - Linear Algebra
 
 ## [Reorder.js (core)](Core)
 
