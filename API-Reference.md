@@ -42,13 +42,23 @@ See one of:
 * [graph.neighbors](Graph#neighbors) - return the list of nodes with an edge to the specified node.
 * [graph.other](Graph#other) - return the other endpoint of an edge, given a link and an edge.
 * [graph.components](Graph#components) - return the list of connected components of the graph.
+* [reorder.graph_random_erdos_renyi](Graph#random) - return a random graph.
+* [reorder.graph_empty](Graph#graph_empty) - return a graph with a specified number of nodes and no links.
+* [reorder.graph_random](Graph#graph_random) - return a random graph with a specified size.
+* [reorder.graph_complete](Graph#graph_complete) - return a complete graph with a specified size.
+* [reorder.graph_connect](Graph#graph_connect) - connect all the components of a specified graph.
+* [reorder.all_pairs_distance](Graph#all_pairs_distance) - return the distance matrix of the weighted graph.
 
 ### [Permutation](Permutation)
 
 ## [Conversion](Conversion)
 
+* [reorder.graph2mat](Conversion#graph2mat) - return a matrix from a graph.
+* [reorder.graph2valuemats](Conversion#graph2valuemats) - return a valued matrix from a weighted graph.
+
 ## [Reordering](Reordering)
 
+* [reorder.valuemats_reorder](Reordering#valuemats_reorder) - reorder an undirected graph using its value matrix and a matrix ordering algorithm.
 ## [Visualization](Visualization)
 
 ## [Tweaking](Tweaking)
