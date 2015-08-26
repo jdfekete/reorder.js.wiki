@@ -6,7 +6,7 @@ Reorder.js uses [semantic versioning](http://semver.org). You can find the curre
 
 See one of:
 * [Core](#core) - Matrix, Graphs, Permutations
-* [Conversion](#conversions) - Converting Matrix into Graphs and vice versa
+* [Conversion](#conversion) - Converting Matrix into Graphs and vice versa
 * [Reordering](#reordering) - Finding a good order
 * [Measure](#measure) - Quality measures
 * [Visualization](#visualization) - Visualizing the results
