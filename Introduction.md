@@ -8,7 +8,7 @@
 
 Visualizing data tables and graph/network can be done using a matrix visualization. [Jacques Bertin](https://en.wikipedia.org/wiki/Jacques_Bertin), the French cartographer and visualization pioneer explained in his book "Semiology of Graphics" that, to make sense of a matrix, it should first be correctly ordered. This is what the **Reorder.js** library is doing.
 
-Ordering is also useful for other purposes. For example, if you want to visualize with [Parallel Coordinates](https://en.wikipedia.org/wiki/Parallel_coordinates), you should provide an order for the dimension axes. **Reorder.js** can be used to find a suitable order.
+Ordering is also useful for other purposes. For example, if you want to visualize with [Parallel Coordinates](https://en.wikipedia.org/wiki/Parallel_coordinates), you should provide an order for the dimension axes. **Reorder.js** can be used to find a suitable order.  See also the poster paper at (https://hal.inria.fr/hal-01214274/file/reorder.pdf).
 
 The library also provide examples of visualizations using reordering; they are based on the [d3.js](http://d3js.org) library.
 
